@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lentera — live status</title>
+<style>
+  body { background: #0b0f0c; color: #d7e4d7; font-family: ui-monospace, Menlo, Consolas, monospace; margin: 0; padding: 24px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  h1 span { color: #7ee2a0; }
+  p.sub { color: #8aa08a; margin: 0 0 20px; }
+  .card { border: 1px solid #2a3a2a; border-radius: 8px; padding: 16px; margin-bottom: 16px; background: #10160f; }
+  .stage { font-size: 28px; font-weight: bold; color: #7ee2a0; }
+  pre { white-space: pre-wrap; word-break: break-word; margin: 0; font-size: 13px; }
+  ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.7; }
+  .q { color: #ffb454; }
+  .foot { color: #8aa08a; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>LENTERA <span>● live status</span></h1>
+  <p class="sub">Research librarian agent — status snapshot, regenerated every run stage.</p>
+
+  <div class="card">
+    <div>Stage: <span class="stage">__STAGE__</span></div>
+    <div>Quarantined (hostile) items: <span class="q">__QUARANTINE_COUNT__</span></div>
+    <div class="foot">Updated: __UPDATED_AT__</div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:14px;margin:0 0 8px;">status.json</h2>
+    <pre>__STATUS_JSON__</pre>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:14px;margin:0 0 8px;">Last 10 trace events</h2>
+    <ul>
+__TRACE_LINES__
+    </ul>
+  </div>
+
+  <p class="foot">Lentera — Agentware Hackathon 2026, Track T3 Research &amp; Study. Cost so far is in status.json (Gemini calls + estimated cost, $0 on the free tier).</p>
+</body>
+</html>
