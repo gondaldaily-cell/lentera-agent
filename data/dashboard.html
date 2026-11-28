@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lentera — live status</title>
+<style>
+  body { background: #0b0f0c; color: #d7e4d7; font-family: ui-monospace, Menlo, Consolas, monospace; margin: 0; padding: 24px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  h1 span { color: #7ee2a0; }
+  p.sub { color: #8aa08a; margin: 0 0 20px; }
+  .card { border: 1px solid #2a3a2a; border-radius: 8px; padding: 16px; margin-bottom: 16px; background: #10160f; }
+  .stage { font-size: 28px; font-weight: bold; color: #7ee2a0; }
+  pre { white-space: pre-wrap; word-break: break-word; margin: 0; font-size: 13px; }
+  ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.7; }
+  .q { color: #ffb454; }
+  .foot { color: #8aa08a; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h1>LENTERA <span>● live status</span></h1>
+  <p class="sub">Research librarian agent — status snapshot, regenerated every run stage.</p>
+
+  <div class="card">
+    <div>Stage: <span class="stage">done</span></div>
+    <div>Quarantined (hostile) items: <span class="q">2</span></div>
+    <div class="foot">Updated: 2026-11-28T10:18:37.315Z</div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:14px;margin:0 0 8px;">status.json</h2>
+    <pre>{
+  "stage": "done",
+  "itemsProcessed": 8,
+  "lastRun": "2026-11-28T10:18:37.314Z",
+  "lastRunStartedAt": "2026-11-28T10:18:23.057Z",
+  "lastError": "",
+  "geminiCalls": 0,
+  "estimatedCostUsd": 0,
+  "quarantineCount": 2,
+  "updatedAt": "2026-11-28T10:18:37.315Z"
+}</pre>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:14px;margin:0 0 8px;">Last 10 trace events</h2>
+    <ul>
+<li>2026-11-28T10:18:37.314Z · self-check · verify-index · ok · 57 index entries, all files present</li>
+<li>2026-11-28T10:18:37.302Z · dedup · isDuplicate · skip: duplicate · 2699.01005</li>
+<li>2026-11-28T10:18:37.301Z · firewall · scanItem · clean · 2699.01005</li>
+<li>2026-11-28T10:18:37.301Z · dedup · isDuplicate · skip: duplicate · 2699.01004</li>
+<li>2026-11-28T10:18:37.301Z · firewall · scanItem · clean · 2699.01004</li>
+<li>2026-11-28T10:18:37.301Z · dedup · isDuplicate · skip: duplicate · 2699.01003</li>
+<li>2026-11-28T10:18:37.301Z · firewall · scanItem · clean · 2699.01003</li>
+<li>2026-11-28T10:18:37.300Z · dedup · isDuplicate · skip: duplicate · sample-rss-2</li>
+<li>2026-11-28T10:18:37.300Z · firewall · scanItem · clean · sample-rss-2</li>
+<li>2026-11-28T10:18:37.300Z · dedup · isDuplicate · skip: duplicate · 2699.01002</li>
+    </ul>
+  </div>
+
+  <p class="foot">Lentera — Agentware Hackathon 2026, Track T3 Research &amp; Study. Cost so far is in status.json (Gemini calls + estimated cost, $0 on the free tier).</p>
+</body>
+</html>
