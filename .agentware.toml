@@ -1,0 +1,3 @@
+[agentware]
+track = "research-study"
+pitch = "Lentera is a research librarian agent that watches arXiv and RSS sources, files new papers with notes, and hands you a weekly reading brief — unattended, with guardrails, a kill switch, and a full audit trail."
