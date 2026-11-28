@@ -1,0 +1,12 @@
+node_modules/
+.env
+STOP
+data/library/*
+data/briefs/*
+data/quarantine/*
+data/traces/*.jsonl
+data/status.json
+!data/library/.gitkeep
+!data/briefs/.gitkeep
+!data/quarantine/.gitkeep
+!data/traces/.gitkeep
